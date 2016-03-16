@@ -1,3 +1,6 @@
 # Welcome to the jackson5 wiki!
-## What is handlebars.js?
-[handlebars.js](http://handlebarsjs.com/) is blablablabla
+### What is handlebars.js?
+[handlebars.js](http://handlebarsjs.com/) is a templating engine based on the Mustache templating engine that adds [a number of features](https://github.com/wycats/handlebars.js#differences-between-handlebarsjs-and-mustache).
+### How did your team use the tool?
+Receptional used handlebars.js to make dynamic pages for the frontend portions of the application to display information from the backend portions of the application.
+### How did you set it up?
