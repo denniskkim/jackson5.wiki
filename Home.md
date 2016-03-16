@@ -7,4 +7,4 @@ Receptional uses handlebars.js to make dynamic pages for the frontend portions o
 Download handlebars.js from [here](http://handlebarsjs.com/installation.html), then put it in the `node_modules` directory. In `app.js`, load handlebars.js with `var handlebars = require('express-handlebars');`, then set it as the view engine with `app.engine('handlebars', handlebars({defaultLayout: 'layout'}));`
 `app.set('view engine', 'handlebars');`.
 
-Then, duplicate all the `.html` views if any have been made already, and change the `.html` extension to `.handlebars`.
+Then, duplicate all the `.html` views if any have been made already, and change the `.html` extensions to `.handlebars`.
