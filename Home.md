@@ -9,4 +9,4 @@ Download handlebars.js from [here](http://handlebarsjs.com/installation.html), t
 
 Then, duplicate all the `.html` views if any have been made already, and change the `.html` extensions to `.handlebars`, and link the views and controllers with routes in `app.js`.
 ### What advice or tips do you have for a future team to adopt?
-Handlebars partials save a lot of code duplication, and Handlebars helpers include some very convenient features such as iteration with the `{{#each}} {{/each}}` block and conditionals with the `{{#if}} {{/if}}`, `{{#else if}}`, and `{{#else}}` blocks.
+Handlebars partials save a lot of code duplication, and Handlebars helpers include some very convenient features such as iteration with the `{{#each}} {{/each}}` block and conditionals with the `{{#if}} {{/if}}`, `{{else if}}`, and `{{else}}` blocks.
