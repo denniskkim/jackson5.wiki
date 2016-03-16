@@ -7,7 +7,6 @@
 * NodeJS
 
 * Rollbars
-Rollbar DOCs
 
 Username: zizhai@ucsd.edu
 Pw: ************
@@ -44,7 +43,6 @@ rollbar.handleUncaughtExceptions("POST_SERVER_ITEM_ACCESS_TOKEN", options);
 
 
 * Logentries
-Logentries DOC
 
 Account 
 User: zizhai@ucsd.edu
