@@ -1,3 +1,4 @@
+###What is Heroku
 ###Usage
 In your terminal or git bash, wherever you can use your node commands, type heroku git:remote -a jackson5. This will set up your git to access the source file in heroku. In order to deploy manually just git add/commit your changes, then type git push heroku master, and this will push your local changes to master for deployment onto heroku.
 
