@@ -1,7 +1,9 @@
+1. Employees are able to update the company information
+* salsa
+* aljda
+2. Saving visitor form causes user to be immediately logged out
+* Upon saving visitor form, View Form is removed from view
 
-* Employees should not be able to update company information
-* Saving check in form causes the user to log out
-* Saving check in form causes View Form to disappear from view
 * Switching from Edit Form to View Form removes Patient Mode from view
 * Numerous dead links
 * Employees still have access to add_employees page through URL (might be okay for employees to view/contact other employees, but not adding them)
