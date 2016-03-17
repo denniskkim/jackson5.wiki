@@ -3,7 +3,7 @@ MongoDB is an open-source document database that provides high performance, high
 Read more about it at http://mongodb.org
 
 ###Usage
-
+Receptional uses mongoDB to store all user, employee, company, and patient information through mLab's cloud database service.
 
 ###Configuration
 You can run your own database on your local machine. 
