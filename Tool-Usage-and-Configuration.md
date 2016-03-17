@@ -2,6 +2,7 @@
 * [Express]()
 * [Handlebars](https://github.com/denniskkim/jackson5/wiki/Handlebars)
 * [Heroku](https://github.com/denniskkim/jackson5/wiki/Heroku)
+* [Logentries]()
 * [MongoDB]()
 * [Node.js]()
 * [NPM]()
