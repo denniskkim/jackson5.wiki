@@ -7,7 +7,7 @@
 * Locating company subdomain should allow for searching using company domain rather than a provided list of companies/subdomain URL (Reported: /Status: Unresolved)
 * Forgot password leads to an error page if not logged in (Reported: /Status: Unresolved)
 
-# UI Specific Bugs
+###UI Specific Bugs
 * Wrapper issue for patient_queue content (Reported: /Status: Unresolved)
 * Drop down menu for navigation bar doesn't work on smaller windows (mobile view) (Reported: /Status: Unresolved)
 * Useless search button on landing page (Reported: /Status: Unresolved)
