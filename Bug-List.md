@@ -1,4 +1,3 @@
-BEES?!
 
 * Employees should not be able to update company information
 * Saving check in form causes the user to log out
