@@ -6,5 +6,4 @@ Business owners are given the ability to import previous employee files and info
 
 Employees are assigned specific login permission using a a secure and personal approach yada yada ya they will have complete control of their information and have their own unique permission
 
-
-
+Slack Integration
