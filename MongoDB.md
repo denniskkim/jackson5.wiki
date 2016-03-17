@@ -15,4 +15,4 @@ For another release of Linux, find your machine at https://docs.mongodb.org/mast
 
 Once you have installed MongoDB, add a blank .env file to project directory. Run `mongod` on the command line before running the project.  
 
-If you want to use a database you can host, you can use a cloud database service such as mLab <http://mlab.com>, formerly known as MongoLab.
+If you want to use a database you can host, you can use a cloud database service such as mLab <http://mlab.com>, formerly known as MongoLab. Once you've created a database on a cloud service, add an environment variable called MONGOLAB_URL whose value is the link to the database.
