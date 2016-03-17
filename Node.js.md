@@ -5,6 +5,8 @@
 
 
 ###Configuration
+
+###Tips
 Installing Node
 
 Go to https://nodejs.org/en/ and then follow their instructions for installing nodejs
