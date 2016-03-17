@@ -1,4 +1,8 @@
+###What is Rollbar
 
+###Usage
+
+###Configuration
 Username: zizhai@ucsd.edu
 Pw: ************
 
