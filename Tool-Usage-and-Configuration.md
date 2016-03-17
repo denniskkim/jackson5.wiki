@@ -4,7 +4,8 @@
 * [Heroku](https://github.com/denniskkim/jackson5/wiki/Heroku)
 * [MongoDB]()
 * [Node.js]()
-* [Rollbars]()
+* [NPM]()
+* [Rollbar]()
 
 Username: zizhai@ucsd.edu
 Pw: ************
