@@ -1,7 +1,8 @@
 ###What is Logentries
+Logentries is the logging service integrated into the Receptional web app. It will send logs from the serverside and the clientside to a central location where they can be viewed together and searched efficiently. Eventually, it should also be integrated with our mobile apps too.
 
 ###Usage
-
+Any normal logging statement should be replaced/amended with an new logging statement using the Logentries libraries. Examples for logging on the Node.js serverside and browser javascript clientside are given below.
 
 ###Configuration
 Account 
