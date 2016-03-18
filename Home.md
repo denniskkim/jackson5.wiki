@@ -1,1 +1,1 @@
-# Welcome to the Jackson5 Receptional wiki!
+## Welcome to the Jackson5 Receptional wiki!
