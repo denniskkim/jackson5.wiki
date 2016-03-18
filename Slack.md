@@ -16,4 +16,3 @@ Here's an example of the commands that users can use on their Slack chat
 
 <b>/removePatient 'patientName'</b> -> this will remove the patient from the appointments list. 
 
-###Configuration
