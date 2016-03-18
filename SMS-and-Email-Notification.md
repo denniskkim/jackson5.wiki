@@ -80,7 +80,8 @@ Include the module
 
 An e-mail can be sent with sendMail(mailOptions[, callback]) command
 
-transport.sendMail(mailOptions, callback);
+`transport.sendMail(mailOptions, callback);`
+
 Where
 
 transport is a transport object created from the nodemailer.createTransport method
@@ -111,6 +112,7 @@ This is a complete example to send an e-mail with plaintext and HTML body
 var nodemailer = require('nodemailer');
 
 `// create reusable transporter object using the default SMTP transport`
+
 `var transporter = nodemailer.createTransport('smtps://user%40gmail.com:pass@smtp.gmail.com');`
 
 `// setup e-mail data with unicode symbols`
@@ -130,6 +132,7 @@ var nodemailer = require('nodemailer');
 `};`
 
 `// send mail with defined transport object`
+
 `transporter.sendMail(mailOptions, function(error, info){`
 
     `if(error){`
