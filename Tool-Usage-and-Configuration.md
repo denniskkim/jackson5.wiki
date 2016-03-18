@@ -8,4 +8,3 @@
 * [Pingdom](https://github.com/denniskkim/jackson5/wiki/Pingdom)
 * [Rollbar](https://github.com/denniskkim/jackson5/wiki/Rollbar)
 * [Slack](https://github.com/denniskkim/jackson5/wiki/Slack)
-* [Twilio](https://github.com/denniskkim/jackson5/wiki/Twilio)
