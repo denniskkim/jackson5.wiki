@@ -1,3 +1,3 @@
 ## Welcome to the Jackson5 Receptional wiki!
 
-![](file:///Users/denniskim/Desktop/logo.png)
+![jackson5/public/img/logo.png]
